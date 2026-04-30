@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CRM Project Demo - Leela Kanthi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+      color: #333;
+    }
+
+    header {
+      background-color: #2c3e50;
+      padding: 30px 20px;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      margin-bottom: 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card h2 {
+      background-color: #3498db;
+      color: #fff;
+      margin: 0;
+      padding: 16px 20px;
+      font-size: 20px;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      max-height: 500px;
+      object-fit: contain;
+      border-top: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2c3e50;
+      color: #ddd;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+  <h2>🚫 Why This Project Is Not Hosted Online</h2>
+  <p style="padding: 0 20px 20px; font-size: 16px;">
+    This project is built using <strong>ColdFusion (CFML)</strong>, which requires a specialized server environment.
+    Most free hosting platforms like GitHub Pages or Vercel do not support ColdFusion.
+    Hosting ColdFusion applications typically requires a paid server or a VPS with Lucee/Adobe CF installed.
+    <br><br>
+    For now, I have created this visual walkthrough to demonstrate all key features and provide access to the full code on GitHub.
+  </p>
+</div>
+
+
+  <header>
+    <div style="text-align: center; margin-top: 20px;">
+  <a href="https://github.com/KanthiLeela/Customer_Relation_Management" target="_blank"
+     style="display: inline-block; background-color: #2ecc71; color: white; padding: 12px 24px;
+            border-radius: 8px; text-decoration: none; font-weight: bold; box-shadow: 2px 2px 10px rgba(0,0,0,0.2);">
+    🔗 View Full Project on GitHub
+  </a>
+</div>
+    <h1>CRM Project - UI Demo by Leela Kanthi</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>🔐 Login Page</h2>
+      <img src="Sc/login.png" alt="Login Page">
+    </div>
+
+    <div class="card">
+      <h2>🏠 Home Dashboard</h2>
+      <img src="Sc/Home.png" alt="Home Page">
+    </div>
+
+    <div class="card">
+      <h2>👥 Customer Management</h2>
+      <img src="Sc/Customer_management.png" alt="Customer Management">
+    </div>
+
+    <div class="card">
+      <h2>📝 Register New Users</h2>
+      <img src="Sc/Register.png" alt="Register Users">
+    </div>
+
+    <div class="card">
+      <h2>📋 View Registered Users</h2>
+      <img src="Sc/Register_users.png" alt="View Registered Users">
+    </div>
+
+    <div class="card">
+      <h2>🚫 Unauthorized Access</h2>
+      <img src="Sc/Access.png" alt="Access Denied">
+    </div>
+
+    <div class="card">
+      <h2>📧 Email Notification Scheduler</h2>
+      <img src="Sc/Email.png" alt="Email Scheduler">
+    </div>
+
+    <div class="card">
+      <h2>📂 Home Menu Navigation</h2>
+      <img src="Sc/menu.png" alt="Home Menu">
+    </div>
+
+    <div class="card">
+      <h2>📄 Download PDF Function</h2>
+      <img src="Sc/PDF.png" alt="PDF Download">
+    </div>
+
+    <div class="card">
+      <h2>🆕 Submit New Request</h2>
+      <img src="Sc/Submit_request.png" alt="Submit Request">
+    </div>
+
+    <div class="card">
+      <h2>👀 View Submitted Requests</h2>
+      <img src="Sc/View_request.png" alt="View Requests">
+    </div>
+  </div>
+  <div class="card">
+  <h2>📘 What I Learned from this CRM Project</h2>
+  <ul style="padding: 20px; font-size: 16px; line-height: 1.8;">
+    <li>How to build a full-stack web application using ColdFusion and MySQL.</li>
+    <li>Worked with sessions, roles (admin/user), and authentication securely.</li>
+    <li>Implemented real-time operations using AJAX (without page reloads).</li>
+    <li>Created PDF reports dynamically and downloaded them via browser.</li>
+    <li>Automated daily email notifications using ColdFusion schedulers and <code>&lt;cfmail&gt;</code>.</li>
+    <li>Learned how to write modular backend logic using CFC components.</li>
+    <li>Handled pagination, filtering, search, and file upload with proper validation.</li>
+    <li>Improved UI design and user experience step-by-step.</li>
+  </ul>
+</div>
+
+
+  <footer>
+    &copy; 2025 Leela Kanthi &mdash; CRM Project | UI Walkthrough
+  </footer>
+
+</body>
+</html>
